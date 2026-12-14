@@ -22,13 +22,13 @@ REGISTRY_STYLES = {
 		'color' : 'ibm',
 	},
 	'retro': {
-		'font'  : 'Hershey-Noialles/Hershey-Noailles-Times-Simplex-Light.ttf',
+		'font'  : 'Hershey/JlopHersheyComplex.ttf',
 		'style' : 'retro.mplstyle',
 		'color' : 'hoyce',
 	},
 	'idl': {
-		'font'  : 'Hershey-Noialles/Hershey_Roman_Simplex.ttf',
-		'style' : 'retro.mplstyle',
+		'font'  : 'Hershey/JlopHersheySimplex.ttf',
+		'style' : ['retro.mplstyle', 'idl.mplstyle'],
 		'color' : 'hoyce',
 	},
 	'futuristic':{
@@ -80,12 +80,14 @@ def set_font(font_file):
 
 def set_mplstyle(mplstyle_file):
 	
-	#Load mplstyle file
+	#Load mplstyle file(s); later files override earlier ones
 	dir_src = os.path.dirname(__file__)
 	dir_src_styles = os.path.join(dir_src, 'styles')
-	style_path = os.path.join(dir_src_styles, mplstyle_file)
+	if isinstance(mplstyle_file, str):
+		mplstyle_file = [mplstyle_file]
+	style_paths = [os.path.join(dir_src_styles, f) for f in mplstyle_file]
 	
 	#Set mplstyle
-	plt.style.use(style_path)
+	plt.style.use(style_paths)
 
 	return

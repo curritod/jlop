@@ -28,7 +28,8 @@ The current avaliable styles are
 - `modern` (default)
 - `classic`: LaTeX-rendered Computer Modern text and math
 - `prd`: LaTeX-rendered Times text and math (`newtx`), as in Physical Review Letters, Physical Review D and other APS journals
-- `retro`
+- `retro`: SuperMongo-era astrophysics plots, with the Hershey Complex Roman font
+- `idl`: like `retro`, with the Hershey Simplex Roman font of IDL and PGPLOT
 - `futuristic`
 - `handwritten`
 
