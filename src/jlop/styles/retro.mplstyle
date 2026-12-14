@@ -1,35 +1,68 @@
 #--------------------
 # Jlop Retro Style
 #--------------------
+#
+# Mimics astrophysics plots of the SuperMongo / PGPLOT / IDL era:
+#  - Hershey vector font drawn with the same pen weight as the axes
+#    (Complex Roman, the SuperMongo default; see idl.mplstyle for Simplex)
+#  - closed box with inward ticks on all four sides, minor ticks everywhere
+#  - one uniform line weight for frame, ticks, curves and text
 
-# LINES 
-lines.linewidth : 0.5     
-lines.linestyle : -          
-lines.markersize : 4.6
-scatter.marker: s 
-scatter.edgecolors: None
+# LINES
+lines.linewidth : 0.8
+lines.linestyle : -
+lines.markersize : 3.0
+lines.markeredgewidth : 0.8
+lines.marker : None
+scatter.marker : s
+scatter.edgecolors : face
 
 # FONTS AND TEXT
-font.size   :  7        
-legend.fontsize		:   7
-font.weight:  100
+# The font itself is registered by jlop.set_style (fonts/Hershey)
+font.size : 8
+axes.unicode_minus : True
+axes.formatter.use_mathtext : False
+mathtext.fontset : custom
+mathtext.rm : Jlop Hershey Complex
+mathtext.it : Jlop Hershey Complex
+mathtext.bf : Jlop Hershey Complex
+mathtext.bfit : Jlop Hershey Complex
+mathtext.sf : Jlop Hershey Complex
+mathtext.tt : Jlop Hershey Complex
+mathtext.cal : Jlop Hershey Complex
+mathtext.default : regular
+mathtext.fallback : stix
 
 # AXES
-axes.linewidth: 0.5
-axes.titlesize: 7
-axes.labelsize : 7
-xtick.labelsize:7
-ytick.labelsize:7
-xtick.major.width:   0.5 
-xtick.minor.width:   0.5     
-ytick.major.width:   0.5 
-ytick.minor.width:   0.5
+axes.linewidth : 0.8
+axes.titlesize : 8
+axes.labelsize : 8
+axes.labelpad : 5.0
 
-#LEGEND
-legend.frameon:       False
-     
+# TICKS
+xtick.labelsize : 8
+ytick.labelsize : 8
+xtick.direction : in
+ytick.direction : in
+xtick.top : True
+ytick.right : True
+xtick.minor.visible : True
+ytick.minor.visible : True
+xtick.major.size : 5.0
+ytick.major.size : 5.0
+xtick.minor.size : 2.5
+ytick.minor.size : 2.5
+xtick.major.width : 0.8
+ytick.major.width : 0.8
+xtick.minor.width : 0.8
+ytick.minor.width : 0.8
+xtick.major.pad : 5.0
+ytick.major.pad : 4.0
+
+# LEGEND
+legend.frameon : False
+legend.fontsize : 8
+legend.handlelength : 2.5
+
 # ERROR BARS
 errorbar.capsize : 0
-lines.markeredgewidth: 0.6
-lines.marker: None
-

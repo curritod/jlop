@@ -1,0 +1,16 @@
+#--------------------
+# Jlop IDL Style
+#--------------------
+#
+# Applied on top of retro.mplstyle: same box and line weights, but with the
+# Hershey Simplex Roman font (IDL's default vector font, !3, and PGPLOT's
+# "normal" font).
+
+mathtext.rm : Jlop Hershey Simplex
+mathtext.it : Jlop Hershey Simplex
+mathtext.bf : Jlop Hershey Simplex
+mathtext.bfit : Jlop Hershey Simplex
+mathtext.sf : Jlop Hershey Simplex
+mathtext.tt : Jlop Hershey Simplex
+mathtext.cal : Jlop Hershey Simplex
+mathtext.fallback : stixsans
