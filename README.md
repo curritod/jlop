@@ -26,7 +26,8 @@ jlop.set_style('modern')
 The current avaliable styles are
 
 - `modern` (default)
-- `classic`
+- `classic`: LaTeX-rendered Computer Modern text and math
+- `prd`: LaTeX-rendered Times text and math (`newtx`), as in Physical Review Letters, Physical Review D and other APS journals
 - `retro`
 - `futuristic`
 - `handwritten`
@@ -39,3 +40,4 @@ In some machines, for the Latex rendering to work, the following packages might 
 - `texlive-latex-extra` 
 - `dvipng`
 - `cm-super`
+- `texlive-fonts-extra` (provides `newtx`, used by the `prd` style)

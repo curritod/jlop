@@ -16,6 +16,11 @@ REGISTRY_STYLES = {
 		'style' : 'classic.mplstyle',
 		'color' : 'ibm',
 	},
+	'prd': {
+		'font'  : None,
+		'style' : 'prd.mplstyle',
+		'color' : 'ibm',
+	},
 	'retro': {
 		'font'  : 'Hershey-Noialles/Hershey-Noailles-Times-Simplex-Light.ttf',
 		'style' : 'retro.mplstyle',
@@ -56,6 +61,10 @@ def set_style(style):
 	return 
 
 def set_font(font_file):
+
+	#Styles that get their font from elsewhere (e.g. LaTeX)
+	if font_file is None:
+		return
 
 	#Load font file
 	dir_src = os.path.dirname(__file__)
