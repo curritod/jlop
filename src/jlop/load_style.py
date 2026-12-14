@@ -44,7 +44,8 @@ def set_style(style):
 	if style not in REGISTRY_STYLES:
 		raise ValueError(f'No style named {style}. Avaliable styles are {REGISTRY_STYLES.keys()}')
 
-	#Reset default values
+	#Reset to matplotlib defaults
+	plt.style.use('default')
 	set_mplstyle('default.mplstyle')
 
 	#Setup style
