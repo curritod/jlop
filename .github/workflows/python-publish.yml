@@ -94,6 +94,20 @@ jobs:
       - name: Install dependencies
         run: poetry install --no-interaction
 
+      # The README uses relative paths so it works locally and on GitHub.
+      # PyPI cannot resolve them, so point them at this exact commit on GitHub.
+      - name: Use absolute links in the PyPI README
+        env:
+          RAW: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}
+          BLOB: https://github.com/${{ github.repository }}/blob/${{ github.sha }}
+        run: |
+          perl -pi -e '
+            s{(!\[[^\]]*\]\()(?!https?://|#)([^)]+)\)}{$1$ENV{RAW}/$2)}g;
+            s{(?<!!)(\[[^\]]*\]\()(?!https?://|#|mailto:)([^)]+)\)}{$1$ENV{BLOB}/$2)}g;
+            s{(<img[^>]*\ssrc=")(?!https?://)([^"]+)"}{$1$ENV{RAW}/$2"}g;
+          ' README.md
+          grep -n -E "raw.githubusercontent|github.com/.*/blob" README.md
+
       - name: Build source and wheel distribution
         run: poetry build
 

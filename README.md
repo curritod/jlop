@@ -33,6 +33,24 @@ The current avaliable styles are
 - `futuristic`
 - `handwritten`
 
+Each style comes with its own color cycle, which can be changed with
+
+```python
+jlop.set_colorcycle('gravipy')
+```
+
+## Examples
+
+The same plot in a few styles and color cycles (made with [`examples/readme_examples.py`](examples/readme_examples.py)):
+
+| `modern` + `gravipy` |
+|:---:|
+| ![modern](examples/figures/modern.png) |
+| **`classic` + `sunset`** |
+| ![classic](examples/figures/classic.png) |
+| **`idl` + `gravipy_pastel`** |
+| ![idl](examples/figures/idl.png) |
+
 ## Known Issues
 
 In some machines, for the Latex rendering to work, the following packages might need to be installed:
