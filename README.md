@@ -33,6 +33,12 @@ The current avaliable styles are
 - `futuristic`
 - `handwritten`
 
+Each style comes with its own color cycle, which can be changed with
+
+```python
+jlop.set_colorcycle('gravipy')
+```
+
 ## Known Issues
 
 In some machines, for the Latex rendering to work, the following packages might need to be installed:
