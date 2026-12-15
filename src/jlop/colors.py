@@ -11,7 +11,9 @@ COLOR_DICTIONARY = {
 	'sunset' 	: [ '#f3e79b', '#fac484', '#f8a07e', '#eb7f86', '#ce6693', '#a059a0', '#5c53a5'],
 	'hoyce'  	: [ '#4e79a7', '#f28e2b', '#800080', '#59a14f', '#ff0000', '#a9a9a9', '#000000'],
 	'lupsasca' 	: [ '#d53e4f', '#fc8d59', '#fee08b', '#e6f598', '#99d594', '#3288bd', '#000000'],
-	'gravipy'	: [ '#3a66ff', '#5a3de0', '#e00070', '#ff4b00', '#ffa700', '#1fa85b']
+	'gravipy'	: [ '#3a66ff', '#5a3de0', '#e00070', '#ff4b00', '#ffa700', '#1fa85b'],
+	# gravipy mixed 50/50 with white
+	'gravipy_pastel': [ '#9cb2ff', '#ac9ef0', '#f080b8', '#ffa580', '#ffd380', '#8fd3ad']
 }
 
 def set_colorcycle(name='default'):
